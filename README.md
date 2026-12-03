@@ -33,4 +33,4 @@ Long term, I want to explore **general-purpose, parallel, and specialized archit
 
 ## 🔗 Links
 
-📄 [Resume](joanna_ju_resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/joannaxiaolinju/)
+📄 [Resume](joanna_ju_resume_pub.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/joannaxiaolinju/)
